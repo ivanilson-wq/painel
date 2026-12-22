@@ -1,74 +1,94 @@
-<h1 align="center">
-  <img src="https://i.ibb.co/7SMc2NX/logo.jpg" alt="DTunnel" style="width: 80px; height: 80px; border-radius: 50%;">
-</h1>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IVN VPN</title>
 
-<p align="center">
- <img src="https://img.shields.io/static/v1?label=DTunnel&message=Mod&color=E51C44&labelColor=0A1033" alt="DTunnelMod" />
-</p>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
 
-![cover](https://i.ibb.co/0yPYBjy/preview.png)
+body {
+  background: #050b09;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
 
-## :rocket: Principais funções
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0 30px;
+}
 
-- [x] Layout storages
-- [x] Edição de textos
-- [x] Edição de layouts
-- [x] Edição de categorias
-- [x] Edição de configurações
+.logo {
+  color: #16e6a0;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
 
-## ✨ Foi utilizado
+.status {
+  background: #10271e;
+  color: #19e6a1;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+}
 
-- [x] Node.js (Runtime)
-- [x] Fastify (Framework web super rapido)
-- [x] Prisma (ORM moderno para bancos de dados)
-- [x] Typescript (Traz segurança e clareza ao código, oferecendo tipagem estática e um desenvolvimento mais robusto)
-- [x] JSON Web Token (Autenticação)
-- [x] BCrypt (Um forte mecanismo de hash para proteger senhas e dados sensíveis)
-- [x] Zod (Oferece validação de dados rápida e flexível em TypeScript)
-- [x] ETA (Uma alternativa EJS mais rápida, leve e configurável)
+.card {
+  background: linear-gradient(145deg,#10231c,#101513);
+  border: 1px solid #19392c;
+  border-radius: 25px;
+  padding: 25px 18px;
+  margin-bottom: 20px;
+}
 
-## Iniciando o projeto
+.subtitle {
+  color: #82958b;
+  font-size: 13px;
+  text-align: center;
+}
 
-Primeiro você deve criar seu arquivo de variável ambiente `.env` na pasta do projeto.
-Exemplo:
+.timer {
+  font-size: 38px;
+  text-align: center;
+  margin: 12px 0;
+  font-weight: bold;
+}
 
-```cl
-PORT=                // 3000
-NODE_ENV=            // "production"
-DATABASE_URL=        // "file:./database.db"
-CSRF_SECRET=         //
-JWT_SECRET_KEY=      //
-JWT_SECRET_REFRESH=  //
-```
+.circle {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  border: 2px solid #176849;
+  box-shadow: 0 0 30px #0c593b55;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px auto;
+  background: radial-gradient(#143c2b,#07130e);
+}
 
-`CSRF_SECRET`, `JWT_SECRET_KEY`, `JWT_SECRET_REFRESH` são chaves secretas sensíveis, ninguém além de você deve ter acesso a elas, para garantir a segurança do painel recomendo que utilizem este comando para gerar chaves privadas:
+.connect {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  border: none;
+  background: #12e9a0;
+  color: #003d28;
+  font-size: 37px;
+  cursor: pointer;
+  box-shadow: 0 0 25px #12e9a055;
+}
 
-```js
-node -e "console.log(require('crypto').randomBytes(256).toString('base64'));"
-```
+.connect.active {
+  background: #ff5656;
 
-### 1. Instale as dependências:
-
-```bash
-npm install
-```
-
-### 2. Gerar artefactos do prisma
-
-```bash
-npx prisma generate
-```
-
-### 3. Crie as migrations do banco de dados
-
-```bash
-npx prisma migrate deploy
-```
-
-### 4. Rodando o projeto
-
-```bash
-npm run start
-```
-
-<br />
+   
